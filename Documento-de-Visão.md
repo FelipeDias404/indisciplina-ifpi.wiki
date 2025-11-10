@@ -10,6 +10,9 @@ Delimitar as características do projeto. Descrever do que se trata, deixando cl
 |**Uma solução seria** |descreva a sua solução.|
 ## 2.1 Instrução Do Problema
 ## 2.2 Problema a serem resolvidos
+|      |      |
+|------|------|
+|**Problema** |**Descrição**|
 
 # 3. Descrição da parte Interessada e do Usuário
 
