@@ -33,13 +33,20 @@ O projeto tem o objetivo de sanar o problema que os docentes do Instituto Federa
 |      |      |
 |------|------|
 |**Recursos** |**Descrição**|
+|**Cadastrar docente** |Permite a rede de professores que atuam na instituição se cadastrarem no software.|
+|**Cadastrar pais e responsáveis do aluno** |Permite que os pais de alunos se cadastrem no software.|
+|**Chat** |Permite a comunicação entre o núcleo gestor e os responsáveis|
+|**Cadastrar advertências** |Permitir que o docente e núcleo gestor do instituto aplique a advertência.|
 
-# 6. Restrições 
-## 6.1 Restrições de Design
-## 6.2 Restrições de Segurança
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
 
-# 7. Fluxo do Processo
+# 6. Casos de Uso
+## 6.1 Diagramas de casos de uso
+## 6.2 Fluxos de Casos de Uso
+
+# 7. Restrições 
+## 7.1 Restrições de Design
+## 7.2 Restrições de Segurança
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
 
 
 
