@@ -23,19 +23,29 @@ O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à 
 
 # 3. Descrição da parte Interessada e do Usuário
 ## 3.1 Resumo das Partes Interessadas
-|                     |                                              |                                                                            |
-|---------------------|----------------------------------------------|----------------------------------------------------------------------------|
-|       **Nome**      |            **Descrição**                     |                              **Função**                                    |
-|Time de Gerenciamento|Grupo de alunos de APS do IFPI-Campus Angical|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.
+|                      |                                              |                                                                            |
+|----------------------|----------------------------------------------|----------------------------------------------------------------------------|
+|       **Nome**       |            **Descrição**                     |                              **Função**                                    |
+|Time de Gerenciamento |Grupo de alunos de APS de TADS do IFPI-Campus Angical |Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
+|Supervisor |Professor Mike Christian de Sousa Araujo da turma de de APS de TADS do IFPI-Campus Angical |Ser o principal orientador da disciplina apresentando os métodos e processos necessários para o desenvolvimento do software, e também supervisionar e avaliar as releases.|
+|Gestão do IFPI Campus Angical | Diretoria geral e de ensino do campus |Usaram o software para gerenciar o andamento do cumprimento do regimento da faculdade.|
+|ETEP |Equipe Técnico Pedagógica |Utilizaram o software para adentra mais no processo de aplicação de advertências em alunos. Além de fortalecer a conexão e comunicação entre a coordenação e pais de alunos.
+|Coordenação do IFPI Campus Angical | Time de coordenadores de cada curso do Campus |Usaram o software como principal ferramenta para aplicar advertências e conseguir uma possível conexão entre responsáveis de discentes e o ETEP.|
+|Responsáveis de alunos |Pais ou responsáveis legais do aluno |Usaram o software para ter uma comunicação estável com o colegiado do campus e ser notificado quando seu filho(a) estiver numa situação de suspensão escolar.|
 
 ## 3.2 Resumo dos Usuários
 |             |                                            |
 |-------------|--------------------------------------------|
 |**Usuários** |**Descrição**                               |
-|Alunos       |Ter acesso as INFRAÇÕES DISCIPLINARES.
+|Coordenação  |Ter uma conexão verdadeira com responsáveis de discentes, além de tirar um pouco de sobrecarga de seus ombros.|
+|ETEP         |Fazer uma comunicação com todas as partes envolvidas no processo de aplicação de uma advertência escolar.|
+|Pais de Alunos |Ter acesso direto com a situação escolar de seu filho(a) e se comunicar com o colegiado da faculdade.
+|Alunos       |Ter acesso as INFRAÇÕES DISCIPLINARES.|
+
 
 # 4. Visão Geral do Produto 
 ## 4.1 Perspectiva do Produto
+O sistema promete proporcionar facilidades ao descomplicar o processo do colegiado ao tentar impor a ordem dentro do instituto. Também fortalecerá a comunicação entre o ambiente escolar e os lares de diversos alunos ao fazer a comunicação entre entre o colegiado e responsáveis de alunos
 ## 4.2 Resumo dos Recursos
 
 # 5. Recursos do Produto (Funcionalidades)
