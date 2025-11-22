@@ -1,29 +1,33 @@
 # 1. Escopo do Projeto
-Delimitar as características do projeto. Descrever do que se trata, deixando claro o contexto.
 
-O projeto tem o objetivo de sanar o problema que os docentes do Instituto Federal do Piauí (IFPI), Campus Angical do Piauí tem. O problema em questão é a dificuldade dos docentes ao tentar aplicar advertências à discentes. O professor, ao tentar exerce o seu poder de mestre da sala, tem que enfrentar dificuldades como ter uma boa comunicação entre os responsáveis do aluno - para notificar e explicar os devidos motivos da advertência - e acessar os mecanismo para de fato aplicar a advertência.
+O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à equipe de docentes do Instituto Federal do Piauí, Campus Angical do Piauí, a aplicação de advertências a discentes que cometem atos indisciplinares no ambiente estudantil do campus. Além disso, busca promover a comunicação entre docentes e pais ou responsáveis dos discentes, fortalecendo não só a efetivação das normas e regras da instituição, como também o vínculo entre o lar e a instituição de ensino no contexto de educar jovens.
 
-# 2. Instrução do Problema 
+
+# 2. Problema
+## 2.1 Instrução Do Problema
 |      |      |
 |------|------|
-|**O problema é** |Dificuldade por parte do professor ao aplicar uma advertência em um aluno.|
-|**O que afeta** | Afeta o bom funcionamento das normas e regras internas da intuição como um centro de ensino, prejudicando docente, discentes e os responsáveis dos alunos.|
-|**O impacto do problema é** |A possível impossibilidade de se aplicar uma advertência ao aluno no papel de pequeno infrator.|
-|**Uma solução seria** |Desenvolver um software capaz de interligar docente e os devidos responsáveis dos alunos.|
-## 2.1 Instrução Do Problema
+|**O problema é** |Dificuldade por parte de professores ao aplicar advertências em alunos. Além da quase existência da comunicação entre o professor e pais ou responsáveis do aluno para o mesmo notificar caso o aluno cometa alguma inflação dentro normas e regras do instituto.
+|**O que afeta?** | As  normas e regras do instituto, o bom funcionamento da instituição no seu papel de promover a educação e o cumprimento de deveres do aluno como cidadão.|
+|**O impacto do problema é** |O aumento da desordem no âmbito escolar, mal funcionamento do do núcleo gestor ou tentar impor a ordem através da organização didática da instituição, etc.|
+|**Uma solução seria** |Uma plataforma que auxiliasse os agentes de ensino à aplicar advertências previstas no estatuto da instituição de ensino, e que facilitasse a comunicação entre a gestão institucional, docentes e pais ou responsáveis dos alunos|
 ## 2.2 Problema a serem resolvidos
 |      |      |
 |------|------|
 |**Problema** |**Descrição**|
 
 # 3. Descrição da parte Interessada e do Usuário
-|      |      |
-|------|------|
-|**Parte interessada** |**Descrição**|
+## 3.1 Resumo das Partes Interessadas
+|                     |                                              |                                                                            |
+|---------------------|----------------------------------------------|----------------------------------------------------------------------------|
+|       **Nome**      |            **Descrição**                     |                              **Função**                                    |
+|Time de Gerenciamento|Grupo de alunos de APS do IFPI-Campus Angical|Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.
 
-|      |      |
-|------|------|
-|**Usuários** |**Descrição**|
+## 3.2 Resumo dos Usuários
+|             |                                            |
+|-------------|--------------------------------------------|
+|**Usuários** |**Descrição**                               |
+|Alunos       |Ter acesso as INFRAÇÕES DISCIPLINARES.
 
 # 4. Visão Geral do Produto 
 ## 4.1 Perspectiva do Produto
