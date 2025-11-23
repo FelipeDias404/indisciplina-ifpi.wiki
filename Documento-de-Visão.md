@@ -7,7 +7,7 @@ O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à 
 ## 2.1 Instrução Do Problema
 |      |      |
 |------|------|
-|**O problema é** |Dificuldades por parte de professores e da coordenação estudantil ao aplicar advertências em alunos. Além da quase inexistência da comunicação entre o professor e pais ou responsáveis do aluno para o mesmo notificar caso o aluno cometa alguma inflação dentro normas e regras do instituto.
+|**O problema é** |Dificuldades por parte de professores e da coordenação estudantil ao aplicar advertências em alunos. Além da quase inexistência da comunicação entre o colegiado e pais ou responsáveis do aluno para o mesmo notificar caso o aluno cometa alguma inflação dentro normas e regras do instituto.
 |**O que afeta?** | As  normas e regras do instituto, o bom funcionamento da instituição no seu papel de promover a educação e o cumprimento de deveres do aluno como cidadão.|
 |**O impacto do problema é** |O aumento da desordem no âmbito escolar, mal funcionamento do núcleo gestor ou tentar impor a ordem através da organização didática da instituição, etc.|
 |**Uma solução seria** |Uma plataforma que auxiliasse os agentes de ensino à aplicar advertências previstas no estatuto da instituição de ensino, e que facilitasse a comunicação entre a gestão institucional, docentes e pais ou responsáveis dos alunos|
@@ -38,8 +38,8 @@ O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à 
 |-------------|--------------------------------------------|
 |**Usuários** |**Descrição**                               |
 |Coordenação  |Ter uma conexão verdadeira com responsáveis de discentes, além de tirar um pouco de sobrecarga de seus ombros.|
-|ETEP         |Fazer uma comunicação com todas as partes envolvidas no processo de aplicação de uma advertência escolar.|
-|Pais de Alunos |Ter acesso direto com a situação escolar de seu filho(a) e se comunicar com o colegiado da faculdade.
+|ETEP         |Utilizaram o sistema para se comunicar com todas as partes envolvidas no processo de aplicação de uma advertência escolar.|
+|Pais de Alunos |Ter acesso direto com a situação escolar de seu filho(a) e se comunicar com o colegiado da faculdade.|# 
 |Alunos       |Ter acesso as INFRAÇÕES DISCIPLINARES.|
 
 
@@ -52,14 +52,16 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 |      |      |
 |------|------|
 |**Recursos** |**Descrição**|
-|**Cadastrar docente** |Permite a rede de professores que atuam na instituição se cadastrarem no software.|
-|**Cadastrar pais e responsáveis do aluno** |Permite que os pais de alunos se cadastrem no software.|
-|**Chat** |Permite a comunicação entre o núcleo gestor e os responsáveis|
-|**Cadastrar advertências** |Permitir que o docente e núcleo gestor do instituto aplique a advertência.|
-
+|**Cadastrar pais e responsáveis do aluno** |Permite que os pais de alunos se cadastrem.|
+|**Chat online** |Permite a comunicação e reuniões entre o colegiado, responsáveis e alunos. Além da comunicação entre o próprio colegiado.|
+|**Registrar advertências** |Possibilita que coordenadores possam registar um inflação no sistema.|
+|**Listar alunos advertências** |O sistema listará alunos que estão com alguma pendência registrada no sistema.|
+|**Painéis variados** |O software irá criar tabelas ou gráficos que mostrariam dados de forma visual. Dados a quantidade de alunos que foram suspensos em determinado mês, possibilitando fazer comparações de desempenho da gestão mensalmente.|
+|**Função de notificar infrações** |Docentes poderão notificar determinada infração cometida por um aluno numa lista semelhante a planilha compartilhada, porem um pouco mais organizada e com notificação para os coordenadores.|
 
 # 6. Casos de Uso
 ## 6.1 Diagramas de casos de uso
+
 ## 6.2 Fluxos de Casos de Uso
 
 # 7. Restrições 
