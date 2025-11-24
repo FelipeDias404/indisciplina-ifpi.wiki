@@ -1,6 +1,6 @@
 # 1. Escopo do Projeto
 
-O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à equipe de docentes do Instituto Federal do Piauí, Campus Angical do Piauí, a aplicação de advertências a discentes que cometem atos indisciplinares no ambiente estudantil do campus. Além disso, busca promover a comunicação entre o corpo docentes e pais ou responsáveis dos discentes, fortalecendo não só a efetivação das normas e regras da instituição, como também o vínculo entre o lar e a instituição de ensino no contexto de educar jovens.
+O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à equipe de docentes do Instituto Federal do Piauí, Campus Angical do Piauí, a aplicação de advertências a discentes que cometem atos indisciplinares no ambiente estudantil do campus. Além disso, busca promover a comunicação entre o colegiado e pais ou responsáveis de discentes, fortalecendo não só a efetivação das normas e regras da instituição, como também o vínculo entre o lar e a instituição de ensino no contexto de educar jovens.
 
 
 # 2. Problema
@@ -55,7 +55,7 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 |**Cadastrar pais e responsáveis do aluno** |Permite que os pais de alunos se cadastrem.|
 |**Chat online** |Permite a comunicação e reuniões entre o colegiado, responsáveis e alunos. Além da comunicação entre o próprio colegiado.|
 |**Registrar advertências** |Possibilita que coordenadores possam registar um inflação no sistema.|
-|**Listar alunos advertências** |O sistema listará alunos que estão com alguma pendência registrada no sistema.|
+|**Listar alunos com advertências** |O sistema listará alunos que estão com alguma pendência registrada no sistema.|
 |**Painéis variados** |O software irá criar tabelas ou gráficos que mostrariam dados de forma visual. Dados a quantidade de alunos que foram suspensos em determinado mês, possibilitando fazer comparações de desempenho da gestão mensalmente.|
 |**Função de notificar infrações** |Docentes poderão notificar determinada infração cometida por um aluno numa lista semelhante a planilha compartilhada, porem um pouco mais organizada e com notificação para os coordenadores.|
 
@@ -66,8 +66,15 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 
 # 7. Restrições 
 ## 7.1 Restrições de Design
+* O design tem que ser simples, de fácil entendimentos dos usuários.
+* A interface tem que ser leve e otimizada para que não exija muito tempo para carregá-la.
 ## 7.2 Restrições de Segurança
+* O sistema exigirá um SGBD robusto para assegurar que nenhum dado de usuário seja vazado.
+* Usar tecnologias de segurança com biometria ou senha de duas etapas.
 ## 7.3 Restrições de Metodologia (Processos e Ferramentas)
-
+* Usar Scrum ou Kanban;
+* Programar em PHP, Java ou outra linguagem exigida pela instituição;
+* Usar MySQL porque a infraestrutura já é assim;
+* Adotar GitHub para controle de versão;
 
 
