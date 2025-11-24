@@ -65,6 +65,103 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 
 ## 6.2 Fluxos de Casos de Uso
 
+## Registrar advertência em aluno(a)
+
+**Ator:** Coordenador de determinado curso
+
+### Fluxo Principal
+1. _Autenticar Coordenador_
+2. Coordenador procura o aluno no sistema informando a matrícula.  
+3. Coordenador encontra o aluno e registra a advertência.  
+4. O sistema efetua o registro.
+
+### Extensões
+- **2a.** Se a matrícula estiver incorreta, solicita que seja digitada novamente.
+
+
+## Cadastrar pais ou responsáveis legais de aluno
+
+**Ator:** Responsável por aluno
+
+## Fluxo normal:
+
+- 1  -   Responsável entra no sistema e acessa a função de cadastro.
+- 2  - Sistema solicita que o responsável lhe envie seu nome, CPF, telefone, email, endereço de moradia e dados de seu filho(a).
+- 3  -  Responsável envia os dados solicitados ao sistema.
+- 4  -  O sistema efetua o cadastro.
+
+## Extensões:
+
+- 2a - Se algum dado for digitado errado, solicitar dados novamente.
+- 2a - Se responsável não tiver alguns dados disponíveis, concluir cadastro com no mínimo nome, CPF e telefone do responsável e aluno.
+
+
+## Notificar infrações de aluno
+
+**Ator principal:** Docente
+ 
+**Ator secundário:** Coordenador de determinado curso
+
+## Fluxo normal:
+
+- 1 - _Autenticar Docente_
+- 2 - Docente acessa a opção de notificar uma infração ao coordenador.
+- 3 - Sistema solicita os seguintes dados: Matrícula do aluno, justificativa da infração, data, hora, local.
+- 4 - Sistema atrela o relato à lista de infrações e envia uma notificação para o coordenador de determinado curso.
+
+## Extensões:
+
+- 3a - Se a matrícula estiver errada, solicitá-la novamente.
+
+
+
+## Acessar lista de alunos com advertências
+
+**Ator principal:** Coordenador de determinado curso.
+
+**Atores secundários:** Diretor(a) Geral ou de Ensino, Aluno, Responsável, ETEP
+
+## Fluxo normal:
+
+- 1 -  _Autenticar Coordenador_
+- 2 -  Coordenador acessa a lista de alunos com advertência registradas no sistema
+- 3 -  Sistema mostra a lista com todas as advertências registradas.
+
+## Extensões:
+
+- 3a - Se não houver alunos com advertências registradas, o sistema informa que a lista está vazia.
+
+ 
+
+## Realizar reunião entre responsáveis e o colegiado no chat online
+
+**Ator principal:** Coordenador
+
+**Atores secundários:** Diretores Gerais ou de Ensino, Corpo Docente, Responsável de Aluno e ETEP.
+
+- 1 - Autenticar Colegiado e Responsáveis
+- 2 -  Coordenador ou outro integrante do colegiado abre uma sala virtual para a reunião no sistema.
+- 3 - Sistema envia uma notificação juntamente com o link da reunião para todos os envolvidos.
+- 4 - Os integrantes acessam o link e entram na sala da reunião.
+
+
+## Acessar painéis de dados estatísticos
+
+**Ator principal:** Coordenador de determinado curso
+**Ator secundário:** Diretor(a) Geral ou de Ensino, ETEP, Docente
+
+- 1 - Autenticar Coordenador 
+- 2 - Coordenador acessa a opção que os sistema exibe vários tipos de gráficos e tabelas com dados estatísticos.
+- 3 - Coordenador seleciona determinado gráfico ou tabela.
+- 4 - Sistema exibe detalhes da tabela.
+
+## Extensões:
+
+- 3a - Gráfico solicitado pelo coordenador pode não está disponível, informar a indisponibilidade e solicitar nova escolha.
+ 
+
+
+
 # 7. Restrições 
 ## 7.1 Restrições de Design
 * O design tem que ser simples, de fácil entendimentos dos usuários.
