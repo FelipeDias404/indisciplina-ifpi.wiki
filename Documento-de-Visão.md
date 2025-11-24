@@ -48,6 +48,13 @@ O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à 
 O sistema promete proporcionar facilidades ao descomplicar o processo do colegiado ao tentar impor a ordem dentro do instituto. Também fortalecerá a comunicação entre o ambiente escolar e os lares de diversos alunos ao fazer a comunicação entre entre o colegiado e responsáveis de alunos
 ## 4.2 Resumo dos Recursos
 
+* Registrar advertências de alunos
+* Notificar infrações feitas por docentes
+* Cadastrar responsáveis
+* Gerar listas de alunos com advertências
+* Realizar reuniões online entre colegiado e responsáveis
+* Exibir painéis estatísticos
+
 # 5. Recursos do Produto (Funcionalidades)
 |      |      |
 |------|------|
@@ -61,7 +68,7 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 
 # 6. Casos de Uso
 ## 6.1 Diagramas de casos de uso
-![diagrama](../casosdeuso.png)
+<img width="1240" height="736" alt="Image" src="https://github.com/user-attachments/assets/3c1b3679-3378-4615-93fb-c7e760133b44" />
 
 ## 6.2 Fluxos de Casos de Uso
 
