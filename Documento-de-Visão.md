@@ -61,7 +61,7 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 
 # 6. Casos de Uso
 ## 6.1 Diagramas de casos de uso
-![Casos de Uso](https://drive.google.com/file/d/19F9HjfTV7DvOgzBzn0C-BcEgv0ZM4KER/view?usp=sharing)
+![Casos de Uso](https://drive.google.com/file/d/1TgFM6B7eUI8T-KlAR2P6kc6S_ubhuFQW/view?usp=drive_link)
 ## 6.2 Fluxos de Casos de Uso
 
 # 7. Restrições 
