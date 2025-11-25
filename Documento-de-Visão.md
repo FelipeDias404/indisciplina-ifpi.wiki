@@ -1,13 +1,13 @@
 # 1. Escopo do Projeto
 
-O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à equipe de docentes do Instituto Federal do Piauí, Campus Angical do Piauí, a aplicação de advertências a discentes que cometem atos indisciplinares no ambiente estudantil do campus. Além disso, busca promover a comunicação entre o colegiado e pais ou responsáveis de discentes, fortalecendo não só a efetivação das normas e regras da instituição, como também o vínculo entre o lar e a instituição de ensino no contexto de educar jovens.
+O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e o corpo docentes do Instituto Federal do Piauí, Campus Angical do Piauí, à aplicação de advertências à discentes que cometem atos indisciplinares no ambiente estudantil do campus. Além disso, busca promover a comunicação entre o colegiado e pais ou responsáveis de discentes, fortalecendo não só a efetivação das normas e regras da instituição, como também o vínculo entre o lar e a instituição de ensino no contexto de educar jovens.
 
 
 # 2. Problema
 ## 2.1 Instrução Do Problema
 |      |      |
 |------|------|
-|**O problema é** |Dificuldades por parte de professores e da coordenação estudantil ao aplicar advertências em alunos. Além da quase inexistência da comunicação entre o colegiado e pais ou responsáveis do aluno para o mesmo notificar caso o aluno cometa alguma inflação dentro normas e regras do instituto.
+|**O problema é** |Dificuldades por parte de professores e da coordenação estudantil ao aplicar advertências em alunos. Além da quase inexistência da comunicação entre o colegiado e pais ou responsáveis do aluno para o mesmo notificar caso o aluno cometa alguma infração dentro normas e regras do instituto.
 |**O que afeta?** | As  normas e regras do instituto, o bom funcionamento da instituição no seu papel de promover a educação e o cumprimento de deveres do aluno como cidadão.|
 |**O impacto do problema é** |O aumento da desordem no âmbito escolar, mal funcionamento do núcleo gestor ou tentar impor a ordem através da organização didática da instituição, etc.|
 |**Uma solução seria** |Uma plataforma que auxiliasse os agentes de ensino à aplicar advertências previstas no estatuto da instituição de ensino, e que facilitasse a comunicação entre a gestão institucional, docentes e pais ou responsáveis dos alunos|
@@ -15,8 +15,8 @@ O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à 
 |      |      |
 |------|------|
 |**Problema** |**Descrição**|
-|Falta de um sistema "fixo" e coeso para notificação de advertências. |Quando um aluno comete alguma inflação, o docente notifica a coordenação através de uma planilha compartilhada, abrindo a possibilidade haver a desorganização de organização dentro da planilha.|
-|Sobrecarga da coordenação. |Há muitas ocorrências de inflação por dia para a coordenação conseguir dar conta de registrar no Sistema Unificado de Administração Pública (SUAP). Essas múltiplas ocorrências acumulam na planilha e demoram muito tempo até o coordenador de determinado curso possa registrá-las.|
+|Falta de um sistema "fixo" e coeso para notificação de infrações. |Quando um aluno comete alguma infração, o docente notifica a coordenação através de uma planilha compartilhada, abrindo a possibilidade haver a desorganização dentro da planilha.|
+|Sobrecarga da coordenação. |Há muitas ocorrências de infração por dia para a coordenação conseguir dar conta de registrar no Sistema Unificado de Administração Pública (SUAP). Essas múltiplas ocorrências acumulam na planilha e demoram muito tempo até o coordenador de determinado curso possa registrá-las.|
 |Falta de vínculo entre a coordenação e o time pedagógico do campus |Há alguns casos em que determinada advertência precisa ser encaminhada para a Equipe Técnico Pedagógica (ETEP). O coordenador o faz todo o processo de registro no SUAP e manda para o ETEP e espera uma quase impossível notificação de retorno de conclusão processual da advertência por parte do ETEP.
 |Imperfeições estruturais dentro do SUAP. |Dentro do SUAP há algumas falhas estruturais, como a ausência de uma função que liste todos alunos que tem registro de advertências, bem com uma função que possibilitasse contagem de advertências de determinado aluno e notificasse o coordenador de determinada disciplina quando um aluno deveria ser suspenso.|
 |Falta de comunicação colegiado - pais ou responsáveis dos alunos. |A comunicação entre a gestão do campus, coordenação, ETEP, corpo docente e pais ou responsáveis de alunos é quase inexistente. Por fatores como o fato da instituição abranger alunos de muitas cidades diferentes de uma região, dificuldades da gestão em conseguir o algum contato telefónico seguro do responsável, além de problemas internos do próprio responsável, o que o dificulta o comparecimento do mesmo na instituição.
@@ -29,7 +29,7 @@ O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à 
 |Time de Gerenciamento |Grupo de alunos de APS de TADS do IFPI-Campus Angical |Gerenciamento de projeto e dos membros do time de desenvolvimento, assim como contato com o cliente para definição de requisitos.|
 |Supervisor |Professor Mike Christian de Sousa Araujo da turma de de APS de TADS do IFPI-Campus Angical |Ser o principal orientador da disciplina apresentando os métodos e processos necessários para o desenvolvimento do software, e também supervisionar e avaliar as releases.|
 |Gestão do IFPI Campus Angical | Diretoria geral e de ensino do campus |Usaram o software para gerenciar o andamento do cumprimento do regimento da faculdade.|
-|ETEP |Equipe Técnico Pedagógica |Utilizaram o software para adentra mais no processo de aplicação de advertências em alunos. Além de fortalecer a conexão e comunicação entre a coordenação e pais de alunos.
+|ETEP |Equipe Técnico Pedagógica |Utilizaram o software para adentra mais no processo de aplicação de advertências em alunos. Além de fortalecer a conexão e comunicação entre a coordenação e pais de alunos.|
 |Coordenação do IFPI Campus Angical | Time de coordenadores de cada curso do Campus |Usaram o software como principal ferramenta para aplicar advertências e conseguir uma possível conexão entre responsáveis de discentes e o ETEP.|
 |Responsáveis de alunos |Pais ou responsáveis legais do aluno |Usaram o software para ter uma comunicação estável com o colegiado do campus e ser notificado quando seu filho(a) estiver numa situação de suspensão escolar.|
 
@@ -37,7 +37,7 @@ O projeto tem como objetivo procurar meios que facilitem ao núcleo gestor e à 
 |             |                                            |
 |-------------|--------------------------------------------|
 |**Usuários** |**Descrição**                               |
-|Coordenação  |Ter uma conexão verdadeira com responsáveis de discentes, além de tirar um pouco de sobrecarga de seus ombros.|
+|Coordenador  |Ter uma conexão verdadeira com responsáveis de discentes, além de tirar um pouco de sobrecarga de seus ombros.|
 |ETEP         |Utilizaram o sistema para se comunicar com todas as partes envolvidas no processo de aplicação de uma advertência escolar.|
 |Pais de Alunos |Ter acesso direto com a situação escolar de seu filho(a) e se comunicar com o colegiado da faculdade.|# 
 |Alunos       |Ter acesso as INFRAÇÕES DISCIPLINARES.|
