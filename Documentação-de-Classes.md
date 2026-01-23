@@ -10,7 +10,10 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Classe|Descrição|Atributos Principais|
 |------|---------|--------------------|
 |Pessoa|Superclasse abstrata que representa qualquer pessoa que interage com o sistema.|Nome, email, telefone,cpf|
+|Usuário| Representação da entidade pessoa dentro do sistema|Login, senha, ativo|
 |Aluno|Subclasse de Pessoa. Representa o estudante que cometeu a infração.|matricula, turma|
+|Responsável|Subclasse de Pessoa. É o responsável lega do estudante, podendo ser o pai, a mãe, avós, etc.|Nível de Parentesco|
+|Servidor|Subclasse de Pessoa. Representa o profissional que atua no Instituto, como Professor(a), Coordenador(a), Pedagogo(a), etc.| Siape|
 
 # 4. Dicionário de Dados
 Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio.
