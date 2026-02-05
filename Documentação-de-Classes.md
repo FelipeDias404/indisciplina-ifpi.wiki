@@ -14,6 +14,12 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Aluno|Subclasse de Pessoa. Representa o estudante que cometeu a infração.|matricula, turma|
 |Responsável|Subclasse de Pessoa. É o responsável lega do estudante, podendo ser o pai, a mãe, avós, etc.|Nível de Parentesco|
 |Servidor|Subclasse de Pessoa. Representa o profissional que atua no Instituto, como Professor(a), Coordenador(a), Pedagogo(a), etc.| Siape|
+|Histórico|Armazena informações já processadas sobre infrações, Advertências e Penalidades do Aluno.|Observações|
+|Infração|Representa a indisciplina cometida por um aluno|Descrição, Gravidade e Data|
+|Advertência|Consequência de infração, podendo ser aplicado ao Aluno uma Advertência oral ou escrita.Porém, sem ainda uma punição de fato.|Tipo, Data|
+|Penalidade|Possível reposta a uma Infração e Advertência graves, podendo o Aluno ser posto a uma atividade educativa ou até mesmo a uma suspensão.|Descrição, Duração|
+
+
 
 # 4. Dicionário de Dados
 Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio.
