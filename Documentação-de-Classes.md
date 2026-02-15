@@ -36,7 +36,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Responsável|nível de parentesco|String(50)|Nível de parentesco entre o responsável e o aluno|Obrigatório|
 |Aluno|matricula|String(50)|Matrícula única do aluno.|Chave primária|
 ||status|String(50)|Situação do Aluno|Opcional|
-||Data de Ingresso| Int| Data de entrada do aluno na instituição| Obrigatório|
+||Data de Ingresso|date| Data de entrada do aluno na instituição| Obrigatório|
 |Coordenador|siape|Int|Número administrativo de recursos humanos do Coordenador.|Obrigatório, Único|
 ||data de entrada|date|Data que o Coordenador entrou no sistema.|Obrigatório|
 |Professor|siape|Int|Número administrativo de recursos humanos do Professor.|Obrigatório, Único|
