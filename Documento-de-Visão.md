@@ -68,7 +68,8 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 
 # 6. Casos de Uso
 ## 6.1 Diagramas de casos de uso
-<img width="1240" height="736" alt="Image" src="https://github.com/user-attachments/assets/3c1b3679-3378-4615-93fb-c7e760133b44" />
+
+![Image](https://github.com/user-attachments/assets/f7ad9038-2c21-401c-a794-50669d600111)
 
 ## 6.2 Fluxos de Casos de Uso
 
@@ -106,8 +107,6 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 ## Notificar infrações de aluno
 
 **Ator principal:** Docente
- 
-**Ator secundário:** Coordenador de determinado curso
 
 ## Fluxo normal:
 
@@ -143,8 +142,6 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 ## Realizar reunião entre responsáveis e o colegiado no chat online
 
 **Ator principal:** Coordenador
-
-**Atores secundários:** Diretores Gerais ou de Ensino, Corpo Docente, Responsável de Aluno e ETEP.
 
 - 1 - Autenticar Colegiado e Responsáveis
 - 2 -  Coordenador ou outro integrante do colegiado abre uma sala virtual para a reunião no sistema.
