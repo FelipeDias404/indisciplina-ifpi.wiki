@@ -20,7 +20,7 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Tipo de Infração|Representa o tipo é grau de Infração.|Gravidade|
 |Penalidade|Possível reposta a uma Infração, podendo o Aluno passar por uma advertência leve ou até mesmo ser posto a uma suspensão.|Descrição, Duração|
 |Assinatura |Assinatura disponibilizada ao Aluno, Responsável e Direção para confirmação de ciência e penalidade ao discente.|Data, Hora|
-|Notificação|Alerta ou sinal informativo nascido de uma infração.|Mensagem, Data de Envio|
+|Notificação|Alerta ou sinal informativo nascido de uma infração.|Mensagem, Data de Envio e Recebimento|
 |Sala Virtual|Local no sistema onde serão feitas reuniões.|Link, Data e Hora de Criação|
 |Reunião|Roda de conversa entre o responsável e colegiado.|Data e Hora, Assunto, Status|
 |Mensagem|Uma das formas dos integrantes da reunião de se comunicarem.|Conteúdo, Data e Hora|
@@ -49,6 +49,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Tipo de Infração|gravidade|String(20)|Medida do quão ruim é a Infração.|Obrigatório|
 |Notificação|mensagem|String(100)|Conteúdo significativo da Notificação.|Obrigatório|
 ||data de envio|date|Data que a Notificação foi enviada|Obrigatório|
+||data de recebimento|date|Data que a Notificação foi recebida.|Obrigatório|
 ||lida|Bolean|Situação da Notificação se ela foi lida ou não.|Obrigatório|
 |Penalidade|tipo|String(50)|Tipo da Penalidade conforme o regime interno.|Obrigatório|
 ||descrição|String(500)|Descrição de como é o porquê da Penalidade.|Obrigatório|
