@@ -4,6 +4,8 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 # 2. Diagrama de Classes
 O diagrama abaixo oferece uma representação visual do modelo.
 
+![alt](url)
+
 # 3. Catálogo de Classes
 A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atributos principais.
 
