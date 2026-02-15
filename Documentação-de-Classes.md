@@ -10,6 +10,9 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Classe|Descrição|Atributos Principais|
 |------|---------|--------------------|
 |Usuário|Superclasse abstrata que representa qualquer pessoa que interage com o sistema.|Nome, email, telefone,cpf|
+|Coordenador|Subclasse de Usuário. Representante a autoridade que tem o poder de decidir e definir uma penalidade.|Siape|
+|Professor|Subclasse de Usuário. Orientador do aluno e autoridade que notifica ocorrência de Infrações.|Siape|
+|Direção|Subclasse de Usuário. Reapresenta o Diretor Geral e Estudantil da instituição.|Siape|
 |Aluno|Subclasse de Usuário. Representa o estudante que cometeu a infração.|Matricula, Turma|
 |Responsável|Subclasse de Usuário. É o responsável legaL do estudante, podendo ser o pai, a mãe, avós, etc.|Nível de Parentesco|
 |Histórico|Armazena informações já processadas sobre infrações e Penalidades do Aluno.|Observações|
