@@ -69,7 +69,7 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 # 6. Casos de Uso
 ## 6.1 Diagramas de casos de uso
 
-![Image](https://github.com/user-attachments/assets/f7ad9038-2c21-401c-a794-50669d600111)
+![Image](https://github.com/user-attachments/assets/03a087cc-e208-4706-b41f-66983f79e492)
 
 ## 6.2 Fluxos de Casos de Uso
 
