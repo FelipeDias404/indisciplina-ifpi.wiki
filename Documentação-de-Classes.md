@@ -13,6 +13,7 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |------|---------|--------------------|
 |Usuário|Superclasse abstrata que representa qualquer pessoa que interage com o sistema.|Nome, email, telefone,cpf|
 |Coordenador|Subclasse de Usuário. Representante a autoridade que tem o poder de decidir e definir uma penalidade.|Siape|
+|ETEP|Subclasse de Usuário. Reapresenta o núcleo pedagógico da instituição.|SIAPE|
 |Professor|Subclasse de Usuário. Orientador do aluno e autoridade que notifica ocorrência de Infrações.|Siape|
 |Direção|Subclasse de Usuário. Reapresenta o Diretor Geral e Estudantil da instituição.|Siape|
 |Aluno|Subclasse de Usuário. Representa o estudante que cometeu a infração.|Matricula, Turma|
@@ -43,6 +44,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||data de entrada|date|Data que o Coordenador entrou no sistema.|Obrigatório|
 |Professor|siape|Int|Número administrativo de recursos humanos do Professor.|Obrigatório, Único|
 ||data de entrada|date|Data que o Professor entrou no sistema.|Obrigatório|
+|ETEP|siape|Int|Número administrativo de recursos humanos do núcleo pedagógico.|Obrigatório, Único|
 |Direção|siape|Int|Número administrativo de recursos humanos da Direção.|Obrigatório, Único|
 ||data de entrada|date|Data que o Direção entrou no sistema.|Obrigatório|
 |Infração|descrição|String(500)|Descrição detalhada de como aconteceu a Infração.|Obrigatório|
