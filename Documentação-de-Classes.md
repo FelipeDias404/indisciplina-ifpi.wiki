@@ -45,15 +45,21 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Tipo de Infração|gravidade|String(20)|Medida do quão ruim é a Infração.|Obrigatório|
 |Notificação|mensagem|String(100)|Conteúdo significativo da Notificação.|Obrigatório|
 ||data de envio|date|Data que a Notificação foi enviada|Obrigatório|
-||lida|Bolean|Situação da Notificação se ele foi lida.|Obrigatório|
+||lida|Bolean|Situação da Notificação se ela foi lida ou não.|Obrigatório|
 |Penalidade|tipo|String(50)|Tipo da Penalidade conforme o regime interno.|Obrigatório|
 ||descrição|String(500)|Descrição de como é o porquê da Penalidade.|Obrigatório|
 ||duração|String(50)|Até quando o discente será posto a penalidade.|Obrigatório|
 |Assinatura|data|date|Quando foi a assinatura.|Obrigatório|
 ||hora|Int|Que horas foi a assinatura.|Obrigatório|
 ||quem assinou|String(20)|Quem assinou a assinatura.|Obrigatório|
-|Histórico|observações|String(100)|Notas e pontuações de cada objeto dentro do histórico.|Obrigatório|
-
-
-
+|Histórico|observações|String(100)|Notas e pontuações de cada coisa dentro do histórico.|Obrigatório|
+|Sala Virtual|link|String(300)|Endereço virtual da Sala.|Obrigatório|
+||data e hora de criação|String(50)|Data e Hora da criação da Sala Virtual.|Obrigatório|
+|Reunião|link|String(300)|Endereço virtual da Reunião.|Obrigatório|
+||data e hora|String(50)|Data e Hora que aconteceu a reunião.|Obrigatório|
+||assunto|String(200)|Do que se trata a reunião.|Obrigatório|
+||status|String(50)|Situação da reunião.|Obrigatório|
+|Mensagem|conteúdo|String(500)|Significado da mensagem.|Obrigatório|
+||data e hora|String(50)|Data e Hora que a mensagem foi enviada ou recebida.|Obrigatório|
+||lida|Bolean|Situação da Mensagem se ela foi lida ou não.|Opcional|
 
