@@ -72,7 +72,7 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 
 ## 6.2 Fluxos de Casos de Uso
 
-## Registrar advertência em aluno(a)
+## Registrar Infrações em aluno(a)
 
 **Ator:** Coordenador de determinado curso
 
@@ -122,7 +122,7 @@ O sistema promete proporcionar facilidades ao descomplicar o processo do colegia
 
 
 
-## Acessar lista de alunos com advertências
+## Acessar lista de alunos com Infrações 
 
 **Ator principal:** Coordenador de determinado curso.
 
