@@ -49,5 +49,11 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Penalidade|tipo|String(50)|Tipo da Penalidade conforme o regime interno.|Obrigatório|
 ||descrição|String(500)|Descrição de como é o porquê da Penalidade.|Obrigatório|
 ||duração|String(50)|Até quando o discente será posto a penalidade.|Obrigatório|
+|Assinatura|data|date|Quando foi a assinatura.|Obrigatório|
+||hora|Int|Que horas foi a assinatura.|Obrigatório|
+||quem assinou|String(20)|Quem assinou a assinatura.|Obrigatório|
+|Histórico|observações|String(100)|Notas e pontuações de cada objeto dentro do histórico.|Obrigatório|
+
+
 
 
