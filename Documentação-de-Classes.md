@@ -42,5 +42,12 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |Infração|descrição|String(500)|Descrição detalhada de como aconteceu a Infração.|Obrigatório|
 ||data e hora|String(50)|Data e Hora que aconteceu a Infração.|Obrigatório|
 ||status|String(50)|Situação da Infração.|Obrigatório|
+|Tipo de Infração|gravidade|String(20)|Medida do quão ruim é a Infração.|Obrigatório|
+|Notificação|mensagem|String(100)|Conteúdo significativo da Notificação.|Obrigatório|
+||data de envio|date|Data que a Notificação foi enviada|Obrigatório|
+||lida|Bolean|Situação da Notificação se ele foi lida.|Obrigatório|
+|Penalidade|tipo|String(50)|Tipo da Penalidade conforme o regime interno.|Obrigatório|
+||descrição|String(500)|Descrição de como é o porquê da Penalidade.|Obrigatório|
+||duração|String(50)|Até quando o discente será posto a penalidade.|Obrigatório|
 
 
