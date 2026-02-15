@@ -16,7 +16,7 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Aluno|Subclasse de Usuário. Representa o estudante que cometeu a infração.|Matricula, Turma|
 |Responsável|Subclasse de Usuário. É o responsável legaL do estudante, podendo ser o pai, a mãe, avós, etc.|Nível de Parentesco|
 |Histórico|Armazena informações já processadas sobre infrações e Penalidades do Aluno.|Observações|
-|Infração|Representa a indisciplina cometida por um Aluno.|Descrição e Data|
+|Infração|Representa a indisciplina cometida por um Aluno.|Descrição, Data e Hora|
 |Tipo de Infração|Representa o tipo é grau de Infração.|Gravidade|
 |Penalidade|Possível reposta a uma Infração, podendo o Aluno passar por uma advertência leve ou até mesmo ser posto a uma suspensão.|Descrição, Duração|
 |Assinatura |Assinatura disponibilizada ao Aluno, Responsável e Direção para confirmação de ciência e penalidade ao discente.|Data, Hora|
